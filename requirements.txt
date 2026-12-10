@@ -1,5 +1,4 @@
 langchain
 langgraph
 python-dotenv
-huggingface-hub
-langchain-huggingface
+langchain-sarvam 

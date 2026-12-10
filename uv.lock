@@ -189,6 +189,7 @@ dependencies = [
     { name = "huggingface-hub" },
     { name = "langchain" },
     { name = "langchain-huggingface" },
+    { name = "langchain-sarvam" },
     { name = "langgraph" },
     { name = "python-dotenv" },
 ]
@@ -198,6 +199,7 @@ requires-dist = [
     { name = "huggingface-hub", specifier = ">=2.6.0" },
     { name = "langchain", specifier = ">=1.5.2" },
     { name = "langchain-huggingface", specifier = ">=1.3.0" },
+    { name = "langchain-sarvam", specifier = ">=0.2.0" },
     { name = "langgraph", specifier = ">=1.2.25" },
     { name = "python-dotenv", specifier = ">=1.2.4" },
 ]
@@ -403,6 +405,20 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/a2/5c/94ffa0c0b9445ac284bf7c0aebf2fa3a32bdf27c20aaf2f061746375b670/langchain_protocol-0.0.22.tar.gz", hash = "sha256:61267bc9f478c9df35ccdafd9fdf556b2698435232d59def54b3809bb02585bb", size = 6508, upload-time = "2026-11-19T15:47:56.068Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/71/0a/e96b6ca3b5a7d91af31fd82aee42e65beb6bbe884587e27df5460feee486/langchain_protocol-0.0.22-py3-none-any.whl", hash = "sha256:d264998a507b735320c15a7b366051cbf41e21f771bea1b03a911f2c58af02e7", size = 7579, upload-time = "2026-11-19T15:47:55.109Z" },
+]
+
+[[package]]
+name = "langchain-sarvam"
+version = "0.2.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "langchain-core" },
+    { name = "pydantic" },
+    { name = "sarvamai" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/ec/56/0d350b9e85dff08c902727ab745beb4d0ee479a53e34fae800e9eafbf25d/langchain_sarvam-0.2.0.tar.gz", hash = "sha256:7562443cdacf5fdbe52dcf903bbc6bcbd941b90d047f190f05072c653f88d062", size = 29157, upload-time = "2026-12-08T09:54:51.379Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/be/af/1b705404e040b1c11c25c7da0841355725b37ae6d36eb88679c97428ea43/langchain_sarvam-0.2.0-py3-none-any.whl", hash = "sha256:ed24acb85eabfa1da2d6a6841c79055e8b29d3c21980bcfe924c4a1ce0481524", size = 20409, upload-time = "2026-12-08T09:54:50.35Z" },
 ]
 
 [[package]]
@@ -723,6 +739,22 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/f3/61/d7545dafb7ac2230c70d38d31cbfe4cc64f7144dc41f6e4e4b78ecd9f5bb/requests-toolbelt-1.0.0.tar.gz", hash = "sha256:7681a0a3d047012b5bdc0ee37d7f8f07ebe76ab08caeccfc3921ce23c88d5bc6", size = 206888, upload-time = "2023-05-01T04:11:33.229Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/3f/51/d4db610ef29373b879047326cbf6fa98b6c1969d6f6dc423279de2b1be2c/requests_toolbelt-1.0.0-py2.py3-none-any.whl", hash = "sha256:cccfdd665f0a24fcf4726e690f65639d272bb0637b9b92dfd91a5568ccf6bd06", size = 54481, upload-time = "2023-05-01T04:11:28.427Z" },
+]
+
+[[package]]
+name = "sarvamai"
+version = "0.1.50"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "httpx" },
+    { name = "pydantic" },
+    { name = "pydantic-core" },
+    { name = "typing-extensions" },
+    { name = "websockets" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/11/c8/b6157427e2a6ea4d12b2e1f69bece7b6f8f99e6ff7350a9e88805d28cb15/sarvamai-0.1.50.tar.gz", hash = "sha256:1137e054a59587c0eae09f01f9e029f6181389e70b8e4c00bd3ca80e51b7a2a2", size = 340917, upload-time = "2026-11-27T10:43:49.81Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/72/f4/8eb585c645dd59467107ee8581428b2b93f1b500c2ed3dd45e21f8c59772/sarvamai-0.1.50-py3-none-any.whl", hash = "sha256:8091e3717a3fdaeccba3458b94451bfe3e1f8897e64185c0a496bd0c6f3b8a8b", size = 709855, upload-time = "2026-11-27T10:43:48.423Z" },
 ]
 
 [[package]]

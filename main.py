@@ -7,23 +7,23 @@ from langgraph.runtime import Runtime
 from langchain.agents import create_agent
 from langchain_core.tools import tool
 from langgraph.checkpoint.memory import InMemorySaver
-from langchain_huggingface import ChatHuggingFace, HuggingFaceEndpoint
+from langchain_sarvam import ChatSarvam
 from langchain_core.messages import AIMessage
 
 from dotenv import load_dotenv
 load_dotenv()
 
-os.environ["HF_TOKEN"]=os.getenv("HF_TOKEN")
+os.environ["SARVAM_API_KEY"]=os.getenv("SARVAM_API_KEY")
 
 
-llm = HuggingFaceEndpoint(
-    repo_id="google/medgemma-2-E4B-it",
+llm = ChatSarvam(
+    model="sarvam-105b",
     temperature=0.0,
     max_new_tokens=512,
     provider="auto",
 )
 
-chat_model = ChatHuggingFace(llm=llm)
+chat_model = ChatSarvam(llm=llm)
 
 #-----------------------------------------Content Filter-------------------------------------------------------------
 class HealthCareSafetyFilter(AgentMiddleware):
@@ -127,3 +127,10 @@ healthcare_bot = create_agent(
 )
 
 print("🏥 Healthcare chatbot with full guardrail stack created!")
+
+config_test = {"configurable": {"thread_id": "healthcare_session_test"}}
+
+result = healthcare_bot.invoke({"messages":[{"role": "user", "content": "What are the symptoms of migraine."}]},
+                               config=config_test)
+
+print(result["messages"][-1].content.strip())
